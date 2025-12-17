@@ -1,0 +1,325 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║          WEB-BASED SUPPLY PLANNING MANAGER - CLOUD DEPLOYMENT              ║
+║          No downloads needed - Just open a link in your browser!           ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+🌐 WHAT YOU'RE GETTING
+═════════════════════════════════════════════════════════════════════════════
+
+A web application that:
+
+✅ Runs 100% in your browser
+✅ No software to install
+✅ Upload your 7 Excel files
+✅ Get instant analysis
+✅ See:
+   - Executive summary with KPIs
+   - Top 20 critical problems ranked by severity
+   - Root cause analysis (demand, supply, location)
+   - Recovery timeline with PO dates
+   - Download results as CSV
+
+✅ Completely FREE to use
+✅ Works on any device (laptop, tablet, phone)
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 1: CREATE A FREE STREAMLIT ACCOUNT (2 minutes)
+═════════════════════════════════════════════════════════════════════════════
+
+1. Go to: https://streamlit.io/
+2. Click "Sign Up" (top right)
+3. Sign in with Google, GitHub, or email
+4. Verify your email
+5. Done!
+
+(Streamlit is FREE and designed for data apps)
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 2: DEPLOY YOUR WEB APP (5 minutes)
+═════════════════════════════════════════════════════════════════════════════
+
+Option A: Using GitHub (Easiest)
+
+1. Create free GitHub account: https://github.com/signup
+
+2. Create a new repository:
+   - Name: "supply-planning-manager"
+   - Make it PUBLIC
+   - Click "Create repository"
+
+3. Upload these 2 files to GitHub:
+   
+   File 1: supply_planning_webapp.py
+   (I created this for you)
+   Location: C:\Users\j0m0zs1\supply_planning_webapp.py
+   
+   File 2: requirements.txt
+   Create a new file with this content:
+   
+   streamlit==1.28.0
+   pandas==2.0.0
+   numpy==1.24.0
+   openpyxl==3.10.0
+
+4. Go to: https://share.streamlit.io/
+   Click "New app"
+   
+5. Fill in:
+   - Repository: yourusername/supply-planning-manager
+   - Branch: main
+   - File path: supply_planning_webapp.py
+   
+6. Click "Deploy"
+   
+7. Wait 1-2 minutes for deployment
+   
+8. You'll get a link like:
+   https://supply-planning-manager-yourusername.streamlit.app/
+   
+9. DONE! Share this link with your team!
+
+
+Option B: Upload directly to Streamlit Cloud
+
+1. On Streamlit website, click "New app"
+2. Choose "Paste GitHub URL"
+3. Paste the URL to your GitHub repo
+4. Done!
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 3: USE YOUR WEB APP (Daily)
+═════════════════════════════════════════════════════════════════════════════
+
+1. Go to your Streamlit link
+   Example: https://supply-planning-manager-yourusername.streamlit.app/
+
+2. You'll see upload boxes on the left side
+
+3. Click each upload box and select your 7 Power BI files:
+   □ CLUB INVENTORY-SUMMARIZED.xlsx
+   □ CLUB INVENTORY-DC.xlsx
+   □ ITEM LEVEL FCST ACCURACY BIAS.xlsx
+   □ data (81).xlsx
+   □ data (82).xlsx
+   □ # OF DAYS UNTIL NEXT MABD.xlsx
+   □ DC PLANNED DELIVERIES.xlsx
+
+4. After uploading, you'll see 5 tabs:
+   
+   📊 Executive Summary
+   - Overall Instock%
+   - Overall Below Pres%
+   - Total items analyzed
+   - Items with problems
+   
+   🚨 Critical Problems
+   - Top 20 problem items ranked by severity
+   - Sortable table
+   - Download as CSV
+   
+   🔍 Root Causes
+   - Demand issues (Forecast < 88%)
+   - Supply issues (OTIF < 80%)
+   - Location issues (Multiple DCs)
+   
+   📅 Recovery Timeline
+   - Next PO delivery dates
+   - Predicted recovery
+   - Incoming quantities
+   
+   📋 Raw Data
+   - Preview of all uploaded data
+
+5. Download results as CSV for sharing
+
+6. Done! Takes 30 seconds!
+
+
+═════════════════════════════════════════════════════════════════════════════
+WHAT IT SHOWS YOU
+═════════════════════════════════════════════════════════════════════════════
+
+EXECUTIVE SUMMARY
+├─ Overall Instock% (vs. your target)
+├─ Overall Below Pres% (vs. your target)
+├─ Total items analyzed
+└─ Items with problems (count + percentage)
+
+CRITICAL PROBLEMS
+├─ Item # and Description
+├─ Vendor
+├─ Current metrics (Instock%, Clubs OOS, Below Pres%)
+├─ Severity score (ranked worst first)
+└─ Download as CSV
+
+ROOT CAUSES
+├─ Forecast accuracy issues
+├─ Supplier OTIF issues
+├─ Location-specific problems
+└─ Cross-reference with your data
+
+RECOVERY TIMELINE
+├─ Next PO delivery dates
+├─ Expected recovery timing
+├─ Incoming quantities
+└─ Download as CSV
+
+RAW DATA
+└─ Preview of all uploaded files
+
+
+═════════════════════════════════════════════════════════════════════════════
+SHARING WITH YOUR TEAM
+═════════════════════════════════════════════════════════════════════════════
+
+Once deployed:
+
+1. Copy your Streamlit link
+   Example: https://supply-planning-manager-yourusername.streamlit.app/
+
+2. Share with your team
+   - Paste in email
+   - Share in Slack
+   - Bookmark it
+
+3. Your team can:
+   - Open the link (no login needed)
+   - Upload files
+   - See analysis
+   - Download results
+
+4. No software to install, no IT approval needed!
+
+
+═════════════════════════════════════════════════════════════════════════════
+DOES IT COST ANYTHING?
+═════════════════════════════════════════════════════════════════════════════
+
+✅ GitHub: FREE
+✅ Streamlit: FREE (for public apps)
+✅ Hosting: FREE
+✅ Bandwidth: FREE
+
+Total cost: $0
+
+No credit card required!
+
+
+═════════════════════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+═════════════════════════════════════════════════════════════════════════════
+
+App won't load?
+→ Check the Streamlit status page
+→ Try refreshing the page
+→ Wait 1-2 minutes for cold start
+
+File upload not working?
+→ Check file size (should be < 200 MB)
+→ Try different file format (Excel or CSV)
+→ Refresh page and try again
+
+Analysis shows errors?
+→ Check column names match expected format
+→ Make sure files have data
+→ Try uploading a smaller file first to test
+
+Need custom columns?
+→ Email me the file structure
+→ I can update the app to match your exact columns
+
+
+═════════════════════════════════════════════════════════════════════════════
+QUICK REFERENCE
+═════════════════════════════════════════════════════════════════════════════
+
+Step 1: Create Streamlit account
+Link: https://streamlit.io/
+
+Step 2: Create GitHub repo
+Link: https://github.com/signup
+
+Step 3: Deploy to Streamlit Cloud
+Link: https://share.streamlit.io/
+
+Step 4: Use the app
+Your link: https://supply-planning-manager-yourusername.streamlit.app/
+
+
+═════════════════════════════════════════════════════════════════════════════
+FILES YOU HAVE
+═════════════════════════════════════════════════════════════════════════════
+
+1. supply_planning_webapp.py
+   └─ The web app code
+   └─ Location: C:\Users\j0m0zs1\supply_planning_webapp.py
+
+2. requirements.txt (you need to create)
+   └─ Lists Python libraries needed
+   └─ Content provided above
+
+3. This guide (WEB_APP_SETUP.txt)
+   └─ Location: C:\Users\j0m0zs1\WEB_APP_SETUP.txt
+
+
+═════════════════════════════════════════════════════════════════════════════
+TIME ESTIMATE
+═════════════════════════════════════════════════════════════════════════════
+
+Setup:
+  Create accounts: 5 min
+  Deploy app: 5 min
+  Total: 10 minutes
+
+Daily use:
+  Upload 7 files: 1 min
+  See analysis: 1 min
+  Download results: 1 min
+  Total: 3 minutes
+
+VS Excel template: SAVES YOU HOURS!
+
+
+═════════════════════════════════════════════════════════════════════════════
+NEXT STEPS
+═════════════════════════════════════════════════════════════════════════════
+
+1. Go to https://streamlit.io/
+   Create free account
+
+2. Go to https://github.com/
+   Create free account
+
+3. Create GitHub repository
+   Add these 2 files:
+   - supply_planning_webapp.py
+   - requirements.txt
+
+4. Go to https://share.streamlit.io/
+   Deploy your app
+
+5. Get your link
+   Share with team!
+
+
+═════════════════════════════════════════════════════════════════════════════
+IT'S THAT SIMPLE! 🚀
+═════════════════════════════════════════════════════════════════════════════
+
+No downloads
+No installation
+No Excel nightmare
+
+Just a link.
+
+Open it, upload files, get analysis.
+
+Done.
+
+═════════════════════════════════════════════════════════════════════════════

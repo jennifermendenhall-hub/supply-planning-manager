@@ -1,0 +1,129 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                    🚀 UPLOAD FILES - SUPER SIMPLE                          ║
+║                          (Just 3 clicks!)                                  ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+📂 YOUR FILES ARE HERE
+═════════════════════════════════════════════════════════════════════════════
+
+C:\Users\j0m0zs1\supply_planning_webapp.py
+C:\Users\j0m0zs1\requirements_for_webapp.txt
+
+
+🌐 UPLOAD TO GITHUB - 3 SIMPLE STEPS
+═════════════════════════════════════════════════════════════════════════════
+
+
+STEP 1: CREATE GITHUB REPO
+───────────────────────────────────────────────────────────────────────────
+
+1. Go to: https://github.com
+
+2. Click "Sign up" (if no account)
+   OR "Sign in" (if you have account)
+
+3. After login, click "+" (top right corner)
+
+4. Click "New repository"
+
+5. Type:
+   Name: supply-planning-manager
+   
+6. Click radio button: PUBLIC
+
+7. Click: "Create repository" (green button)
+
+DONE! ✓
+
+
+STEP 2: UPLOAD FIRST FILE
+───────────────────────────────────────────────────────────────────────────
+
+1. On your new repo page, click: "Add file"
+
+2. Click: "Upload files"
+
+3. You'll see: "Drag files here" box
+
+4. Open File Explorer:
+   Address bar: C:\Users\j0m0zs1\n   
+5. Find: supply_planning_webapp.py
+
+6. Drag it into the GitHub upload box
+   (or click box and select file)
+
+7. Click: "Commit changes" (green button)
+
+DONE! ✓
+
+
+STEP 3: UPLOAD SECOND FILE
+───────────────────────────────────────────────────────────────────────────
+
+1. Click: "Add file" again
+
+2. Click: "Upload files"
+
+3. Find: requirements_for_webapp.txt
+
+4. Drag it into the upload box
+
+5. **IMPORTANT**: Change the name
+   From: requirements_for_webapp.txt
+   To: requirements.txt
+   (Delete the "_for_webapp" part)
+
+6. Click: "Commit changes"
+
+DONE! ✓
+
+
+✅ YOU'RE DONE WITH GITHUB!
+═════════════════════════════════════════════════════════════════════════════
+
+You should now see in your GitHub repo:
+✓ README.md
+✓ supply_planning_webapp.py
+✓ requirements.txt
+
+
+🚀 NEXT: DEPLOY TO STREAMLIT
+═════════════════════════════════════════════════════════════════════════════
+
+1. Go to: https://share.streamlit.io/
+
+2. Click "New app"
+
+3. Fill in:
+   Repository: your-username/supply-planning-manager
+   Branch: main
+   File: supply_planning_webapp.py
+
+4. Click "Deploy"
+
+5. Wait 1-2 minutes
+
+6. Get your link!
+
+THAT'S IT! 🎉
+
+
+💡 QUICK LINKS
+═════════════════════════════════════════════════════════════════════════════
+
+GitHub signup: https://github.com/signup
+GitHub login: https://github.com/login
+Streamlit deploy: https://share.streamlit.io/
+
+
+❓ STUCK?
+═════════════════════════════════════════════════════════════════════════════
+
+For detailed step-by-step with screenshots:
+Read: C:\Users\j0m0zs1\UPLOAD_FILES_STEP_BY_STEP.txt
+
+
+═════════════════════════════════════════════════════════════════════════════

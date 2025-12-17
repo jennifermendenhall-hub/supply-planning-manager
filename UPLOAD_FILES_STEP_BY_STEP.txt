@@ -1,0 +1,272 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║              HOW TO UPLOAD FILES TO GITHUB - STEP BY STEP                  ║
+║              With screenshots and exact button locations                   ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+📝 BEFORE YOU START
+═════════════════════════════════════════════════════════════════════════════
+
+You need TWO files ready on your computer:
+
+1. supply_planning_webapp.py
+   Location: C:\Users\j0m0zs1\supply_planning_webapp.py
+
+2. requirements_for_webapp.txt (we'll rename to requirements.txt)
+   Location: C:\Users\j0m0zs1\requirements_for_webapp.txt
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 1: GO TO GITHUB AND CREATE ACCOUNT (if you haven't)
+═════════════════════════════════════════════════════════════════════════════
+
+1. Open your browser
+2. Go to: https://github.com
+3. Click "Sign up" (top right corner)
+4. Follow the steps:
+   - Enter email
+   - Create password
+   - Create username
+   - Verify email
+5. Done! You now have a GitHub account
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 2: CREATE A NEW REPOSITORY
+═════════════════════════════════════════════════════════════════════════════
+
+1. Log in to GitHub (if not already)
+   Go to: https://github.com/login
+
+2. Click the "+" icon in the TOP RIGHT corner
+   (Next to your profile picture)
+
+3. Click "New repository"
+   (You'll see a dropdown menu)
+
+4. A form appears. Fill it in:
+
+   FIELD 1: Repository name *
+   └─ Type: supply-planning-manager
+   
+   FIELD 2: Description (optional)
+   └─ Type: Walmart supply planning analysis tool
+   
+   FIELD 3: Public or Private?
+   └─ Click the RADIO BUTTON for "Public"
+      (This is IMPORTANT - must be public!)
+   
+   FIELD 4: Initialize this repository with...
+   └─ Check the box: "Add a README file"
+
+5. Click the green "Create repository" button at the bottom
+
+6. SUCCESS! You now have an empty GitHub repository
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 3: UPLOAD YOUR FILES
+═════════════════════════════════════════════════════════════════════════════
+
+NOW YOU'LL SEE YOUR EMPTY REPOSITORY PAGE.
+
+Look for a button that says "Add file" (top right area)
+
+There are 2 options:
+  ☐ Create new file
+  ☑ Upload files ← CLICK THIS ONE
+
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 4: UPLOAD FIRST FILE - supply_planning_webapp.py
+═════════════════════════════════════════════════════════════════════════════
+
+1. Click "Upload files" button
+
+2. You'll see:
+   "Drag files here to add them to your repository"
+   OR a "choose your files" link
+
+3. OPTION A - Drag and drop:
+   └─ Open File Explorer: C:\Users\j0m0zs1\n   └─ Find: supply_planning_webapp.py
+   └─ Drag it to the GitHub upload box
+   └─ It will show "1 file selected"
+
+   OPTION B - Click to select:
+   └─ Click the "choose your files" link
+   └─ Browse to: C:\Users\j0m0zs1\n   └─ Click on: supply_planning_webapp.py
+   └─ Click "Open"
+   └─ It will upload
+
+4. You'll see the file name appear
+
+5. Scroll down and click the green "Commit changes" button
+
+6. DONE! First file uploaded!
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 5: UPLOAD SECOND FILE - requirements.txt
+═════════════════════════════════════════════════════════════════════════════
+
+1. Click "Add file" button again (top right)
+
+2. Click "Upload files"
+
+3. Drag or select: requirements_for_webapp.txt
+   Location: C:\Users\j0m0zs1\requirements_for_webapp.txt
+
+4. Upload it the same way as the first file
+
+5. You'll see the file name in the upload area
+
+6. IMPORTANT: Before clicking "Commit changes":
+   └─ Look at the file name shown
+   └─ It says: requirements_for_webapp.txt
+   └─ Change it to: requirements.txt
+   └─ Delete the "_for_webapp" part
+   
+   (Look for a text field showing the file name you can edit)
+
+7. Click "Commit changes" button
+
+8. DONE! Second file uploaded!
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 6: VERIFY FILES ARE THERE
+═════════════════════════════════════════════════════════════════════════════
+
+1. You should now see your repository with 3 files:
+   ☑ README.md (created automatically)
+   ☑ supply_planning_webapp.py
+   ☑ requirements.txt
+
+2. If you see all 3 files, you're done!
+
+3. Copy your repository URL:
+   It's in the address bar, looks like:
+   https://github.com/yourusername/supply-planning-manager
+
+4. Save this URL for the next step!
+
+
+═════════════════════════════════════════════════════════════════════════════
+STEP 7: DEPLOY TO STREAMLIT (NEXT STEP)
+═════════════════════════════════════════════════════════════════════════════
+
+Now that your files are on GitHub, go to:
+https://share.streamlit.io/
+
+Fill in:
+  Repository: yourusername/supply-planning-manager
+  Branch: main
+  File path: supply_planning_webapp.py
+
+Click "Deploy"
+
+Wait 1-2 minutes...
+
+You'll get a link like:
+https://supply-planning-manager-yourusername.streamlit.app/
+
+That's your web app!
+
+
+═════════════════════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+═════════════════════════════════════════════════════════════════════════════
+
+"I can't find the Add file button"
+→ Look at top right of your repository page
+→ You should see a button that says "Add file"
+→ Click the dropdown arrow next to it
+
+"The file name keeps getting changed"
+→ When uploading requirements_for_webapp.txt
+→ Look for a text field where you can edit the name
+→ Change it to: requirements.txt
+→ Then commit
+
+"I don't see the upload box"
+→ Make sure you clicked "Upload files" (not "Create new file")
+→ You need the upload area to drag files
+
+"It says the file already exists"
+→ You're trying to upload a file you already uploaded
+→ Skip to the next file
+→ All 3 files should be there (README, webapp, requirements)
+
+"I can't find my files on my computer"
+→ They're at: C:\Users\j0m0zs1\n→ Open File Explorer
+→ Paste that in the address bar
+→ You'll see the files
+
+
+═════════════════════════════════════════════════════════════════════════════
+VISUAL SUMMARY
+═════════════════════════════════════════════════════════════════════════════
+
+GitHub Page Layout:
+
+┌─────────────────────────────────────────────────────────┐
+│ GitHub  [+] [Your Profile]                              │ ← Top right
+└─────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────┐
+│ yourusername / supply-planning-manager                   │
+│                                                          │
+│ [Add file ▼] [Code] [Issues] [Pull requests]          │
+│                                                          │
+│ 📁 README.md                                             │
+│ 📄 supply_planning_webapp.py                             │
+│ 📄 requirements.txt                                      │
+│                                                          │
+└─────────────────────────────────────────────────────────┘
+
+
+═════════════════════════════════════════════════════════════════════════════
+CHECKLIST
+═════════════════════════════════════════════════════════════════════════════
+
+□ Created GitHub account
+□ Created new repository named "supply-planning-manager"
+□ Made it PUBLIC
+□ Uploaded supply_planning_webapp.py
+□ Uploaded requirements_for_webapp.txt (renamed to requirements.txt)
+□ Can see all 3 files in the repository:
+  □ README.md
+  □ supply_planning_webapp.py
+  □ requirements.txt
+□ Copied repository URL
+
+
+═════════════════════════════════════════════════════════════════════════════
+NEXT: DEPLOY TO STREAMLIT
+═════════════════════════════════════════════════════════════════════════════
+
+Once files are uploaded to GitHub:
+
+1. Go to: https://share.streamlit.io/
+2. Click "New app"
+3. Fill in:
+   Repository: yourusername/supply-planning-manager
+   Branch: main
+   File: supply_planning_webapp.py
+4. Click "Deploy"
+5. Wait 1-2 minutes
+6. Get your live link!
+
+
+═════════════════════════════════════════════════════════════════════════════
+DONE! 🎉
+═════════════════════════════════════════════════════════════════════════════
+
+Once files are uploaded, Streamlit can deploy your web app!
+
+Then you'll have a working link you can share with your team.
+
+═════════════════════════════════════════════════════════════════════════════
